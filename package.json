@@ -1,0 +1,1 @@
+{"name":"tripsphere","private":true,"scripts":{"dev":"docker compose up --build","test":"npm run test --workspace apps/api && npm run test --workspace apps/pricing","lint":"npm run lint --workspace apps/web"},"workspaces":["apps/api","apps/web"]}

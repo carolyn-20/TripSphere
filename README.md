@@ -39,6 +39,13 @@ docker compose down -v
 docker compose up --build
 ```
 
+## Deploy to Render
+1. Push the repository to GitHub and create a Blueprint in Render using the repository's `render.yaml`.
+2. When prompted, set `NEXT_PUBLIC_API_URL` to the public API URL followed by `/api` (for example, `https://tripsphere-api.onrender.com/api`).
+3. Deploy the Blueprint. The API initializes the PostgreSQL schema and sample properties on startup.
+
+The Blueprint creates the web app, API, pricing service, and PostgreSQL database on Render's free plans. Free services may sleep when idle, and free PostgreSQL databases are temporary; use an appropriate paid plan for persistent production data.
+
 ## Demo flow
 1. Create an account at `/login` (choose Traveler or Manager during registration).
 2. Search stays, open a property and select a room.
